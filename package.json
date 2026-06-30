@@ -1,0 +1,19 @@
+{
+  "name": "hostinger-email-server",
+  "version": "1.0.0",
+  "description": "Hostinger IMAP Email Fetch Server for Good Move Hiring CRM",
+  "main": "hostinger-email-server.js",
+  "scripts": {
+    "start": "node hostinger-email-server.js",
+    "dev": "node hostinger-email-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "imap": "^0.8.19",
+    "mailparser": "^3.6.5",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
